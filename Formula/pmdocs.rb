@@ -3,8 +3,8 @@
 class Pmdocs < Formula
   desc "Native CLI for Payload Markdown Docs"
   homepage "https://github.com/valkyrianlabs/payload-markdown-docs"
-  url "https://github.com/valkyrianlabs/payload-markdown-docs/releases/download/v1.4.1/pmdocs-1.4.1.tar.gz"
-  sha256 "7d77387307cf2e319be2dd7caf928338f389dfdd05fdc3a658aec8a4ec7ab477"
+  url "https://github.com/valkyrianlabs/payload-markdown-docs/releases/download/v1.5.0/pmdocs-1.5.0.tar.gz"
+  sha256 "1bd4f6f6f94cec7501e2c819dd064571106f5f80e832125ea52b112e3365b36d"
   license "MIT"
   head "https://github.com/valkyrianlabs/payload-markdown-docs.git", branch: "main"
 
