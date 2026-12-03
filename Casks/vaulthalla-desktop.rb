@@ -2,8 +2,8 @@
 # valkyrianlabs/homebrew-tap repository as Casks/vaulthalla-desktop.rb:
 #   brew install --cask valkyrianlabs/tap/vaulthalla-desktop
 cask "vaulthalla-desktop" do
-  version "0.9.1"
-  sha256 "ed780e94bfd830307b8f3474a33f6201a1ff9983e8efb26c3f350dfb0621c96c"
+  version "0.10.0"
+  sha256 "882a41bf0801188f59d338b9c9f37e4e9c612d24f969bdb1da724765b767a23e"
 
   url "https://github.com/valkyrianlabs/vaulthalla-desktop-releases/releases/download/v#{version}/Vaulthalla-#{version}.dmg"
   name "Vaulthalla Desktop"
