@@ -7,8 +7,8 @@ class VlRelease < Formula
 
   desc "Deterministic release toolkit for Valkyrian Labs projects"
   homepage "https://github.com/valkyrianlabs/vl-release"
-  url "https://github.com/valkyrianlabs/vl-release/releases/download/v0.7.0/vl-release-0.7.0.tar.gz"
-  sha256 "2f8e340b7b99bad4f57e3e339707fa03f896d94f9f5eda73595e630a771e38d2"
+  url "https://github.com/valkyrianlabs/vl-release/releases/download/v0.8.0/vl-release-0.8.0.tar.gz"
+  sha256 "6226e266870c113c50bf370c5a4dfef86d34a6a8ef3eb2169ae0d1309124b5b6"
   license "MIT"
   head "https://github.com/valkyrianlabs/vl-release.git", branch: "main"
 
