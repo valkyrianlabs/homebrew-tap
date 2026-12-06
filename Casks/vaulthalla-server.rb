@@ -3,8 +3,8 @@
 # valkyrianlabs/tap/vaulthalla-server` runs the same package as `sudo installer -pkg`, so both paths provision
 # identically. The `vaulthalla` meta cask depends on it.
 cask "vaulthalla-server" do
-  version "1.32.0"
-  sha256 "d59bec027a3379b54c5af2cfe89d14d42a9853f05d54fea790ba82a6ef37b3a5"
+  version "1.33.1"
+  sha256 "9836a131f3c10644db1d02b0e0184c2d4787a23672e486f53bcb0339b995850d"
 
   url "https://github.com/valkyrianlabs/vaulthalla-server/releases/download/v#{version}/vaulthalla-#{version}-arm64.pkg"
   name "Vaulthalla Server"
