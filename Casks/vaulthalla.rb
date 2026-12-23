@@ -6,8 +6,8 @@
 #
 # Homebrew loads a dependency cask only from a trusted tap: run `brew trust valkyrianlabs/tap` once first.
 cask "vaulthalla" do
-  version "1.40.0"
-  sha256 "00d16af545926f4bda82d4b1e72dfe210524abb3937d4de50caa2a3de69b8907"
+  version "1.41.1"
+  sha256 "375f6cde4b62c50c814a4eee4936b3fa075f5d134fdf369e39b3db5899447e0b"
 
   url "https://github.com/valkyrianlabs/vaulthalla-server/releases/download/v#{version}/vaulthalla-#{version}-arm64.pkg.sha256"
   name "Vaulthalla"
