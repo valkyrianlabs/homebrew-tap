@@ -6,7 +6,7 @@ cask "vaulthalla-server" do
   version "1.44.2"
   sha256 "90d42ffebf4a62c3c0c4b43b7f043a7e892c503e87936b5df0581bf65a42e9be"
 
-  url "https://github.com/valkyrianlabs/vaulthalla-server/releases/download/v#{version}/vaulthalla-#{version}-arm64.pkg"
+  url "https://github.com/vaulthalla/server/releases/download/v#{version}/vaulthalla-#{version}-arm64.pkg"
   name "Vaulthalla Server"
   desc "Self-hosted encrypted cloud: server, web console and vh CLI"
   homepage "https://vaulthalla.io/"
