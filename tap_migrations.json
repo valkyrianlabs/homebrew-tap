@@ -1,0 +1,5 @@
+{
+  "vaulthalla": "vaulthalla/tap/vaulthalla",
+  "vaulthalla-desktop": "vaulthalla/tap/vaulthalla-desktop",
+  "vaulthalla-server": "vaulthalla/tap/vaulthalla-server"
+}
